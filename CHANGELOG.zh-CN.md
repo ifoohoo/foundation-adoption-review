@@ -1,5 +1,20 @@
 # 变更日志
 
+<!-- release-skill:changelog:start version=0.39.3 locale=zh-CN baseline=sha256:9baf7f3621071afae785e407107b0aae33b1fbefd53499326d46ce9e25b4f59e -->
+## [0.39.3] - 2026-11-29
+
+随 Foundation 0.39.3 锁步补丁发布，优化中文安装与排障说明表达，保持三个共享技能字节与四宿主清单结构不变。
+
+### 变更
+
+- 插件与四宿主清单版本锁步前移至 0.39.3，优化中文 README 说明表达（三个共享技能无接口变更）。
+
+### 升级说明
+
+与 Foundation 0.39.3 锁步采用。
+<!-- release-skill:changelog:end version=0.39.3 locale=zh-CN -->
+
+
 <!-- release-skill:changelog:start version=0.39.2 locale=zh-CN baseline=sha256:f7ed38b538a42cdeca0d363cc53a0a70bc82d57bdb76e951f86cd347fe005bdc -->
 ## [0.39.2] - 2026-11-26
 

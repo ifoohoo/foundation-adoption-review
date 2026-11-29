@@ -3,20 +3,20 @@
 
 # foundation-adoption-review
 
-<!-- release-skill:release-version: 0.39.2 -->
+<!-- release-skill:release-version: 0.39.3 -->
 
 <!-- release-skill:managed:start id=latest-release -->
-**0.39.2** (2026-11-26)
+**0.39.3** (2026-11-29)
 
-随 Foundation 0.39.2 锁步版本对齐，无新增插件入口变更，保持工程初始化与只读采用审查兼容。
+随 Foundation 0.39.3 锁步补丁发布，优化中文安装与排障说明表达，保持三个共享技能字节与四宿主清单结构不变。
 
 **变更**
 
-- 插件与四宿主清单版本锁步对齐至 0.39.2（无功能接口变更）。
+- 插件与四宿主清单版本锁步前移至 0.39.3，优化中文 README 说明表达（三个共享技能无接口变更）。
 
 **升级说明**
 
-与 Foundation 0.39.2 锁步采用。
+与 Foundation 0.39.3 锁步采用。
 <!-- release-skill:managed:end id=latest-release -->
 
 `foundation-adoption-review` 是一个只读诊断 Skill，用来判断项目能否复用已经发布的 Foundation 能力。它读取调用方提供的 capability catalog 与 `adopt-plan` 结果，把需求归为直接采用、薄适配、候选匹配、无匹配或漏看已有能力。
@@ -45,7 +45,7 @@ Plugin 维护三份共享 Skill。根级 Agent Plugin manifest 用于准备 Curs
 
 ## 安装
 
-本插件为开源Plugin，不通过npm发布。Skill Family Hub为当前公开市场入口。仓库包含根级Agent Plugin manifest、四份宿主manifest及三个Skill载荷，不含市场索引。Cursor Marketplace提交审核需另行处理。安装流程为：先添加Hub，再按已支持Hub路径安装。
+本插件为开源插件，不通过 npm 发布，当前公开市场入口为 Skill Family Hub。仓库包含根级 Agent Plugin 清单、四份宿主清单与三个共享 Skill 载荷，本身不含市场索引；Cursor Marketplace 提交与审核需另行处理。安装时先登记 Hub 市场，再按对应宿主命令安装：
 
 ```text
 # Codex
@@ -65,7 +65,7 @@ qoder plugins marketplace add ifoohoo/skill-family-hub
 qoder plugins install foundation-adoption-review@skill-family-hub
 ```
 
-Kimi Code 通过 release-skill 的受控交互流程，从冻结的 Plugin 公开仓以 0.32.0 版本的精确 tag 安装。其在 Skill Family Hub 中的登记与门禁验证独立进行，仅在 Hub 更新完成并确认接受后，才执行对应宿主路径的安装与检查。WorkBuddy 依赖桌面端插件市场，与 CodeBuddy 共用 Hub 的 codebuddy 分发面，但其安装流程、发现机制、调用结果需独立验证。Qoder 使用 Hub 的 qoder 分发面，其安装、发现、来源绑定、Skill 加载及一次只读调用，均依据 Qoder CLI 1.1.30 的原验收范围分别进行检查。
+Kimi Code 可通过 `release-skill` 的受控交互流程从公开仓库精确标签安装，其 Skill Family Hub 登记与门禁核验独立推进；WorkBuddy 通过桌面端插件市场消费 Hub 的 `codebuddy` 分发面，安装、发现与调用结果须独立核验；Qoder 使用 Hub 的 `qoder` 分发面，按 Qoder CLI `1.1.30` 验收范围分别核对安装、发现、来源绑定、Skill 加载与只读调用。
 
 只有发布完成、验证通过且 Hub 接受登记后，才执行这些宿主检查。发布后验证步骤会为既有条目生成冻结的更新提案，再由 Hub 的独立流程摄入、校验并发布。仓库当前的源码状态不能单独证明市场已经可用。
 
@@ -108,11 +108,11 @@ Kimi Code 通过 release-skill 的受控交互流程，从冻结的 Plugin 公�
 
 Foundation 的普通工程检查属于静态检查：它读取声明、配置和文件，不运行目标 Skill、业务脚本或 hooks。检查发现只在所选政策的适用范围内成立。Foundation 既有版本与入口假设不是单包、独立版本单元、非 npm 来源或所有语言与宿主都必须遵守的通用规则。
 
-## 出现失败时
+## 常见故障排查
 
-安装或诊断失败时，只报告错误并停止。由人工核对 GitHub 访问、Marketplace 条目与版本，以及三份输入是否完整。不要自动修复安装或输入。
+安装或诊断失败时，直接报告错误并停止，由维护者核对 GitHub 访问状态、Marketplace 条目版本以及三份输入材料是否齐备，不要自动修复安装环境或篡改输入。
 
-拿到诊断结果后，按报告中的能力 ID 和最小采用路径人工处理下一步。资格检查与 Audit 判断另行评审。
+拿到诊断结论后，按报告列出的能力 ID 与最小采用路径处理下一步；真实宿主资格检查与 Audit 合规评审独立推进。
 
 在获授权的 Plugin 研发流程中运行本地闭包测试：
 

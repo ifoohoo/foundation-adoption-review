@@ -3,20 +3,20 @@
 
 # foundation-adoption-review
 
-<!-- release-skill:release-version: 0.39.2 -->
+<!-- release-skill:release-version: 0.39.3 -->
 
 <!-- release-skill:managed:start id=latest-release -->
-**0.39.2** (2026-11-26)
+**0.39.3** (2026-11-29)
 
-Lockstep 0.39.2 version alignment with no functional entrypoint changes, preserving engineering initialization and read-only adoption review compatibility.
+Lockstep 0.39.3 patch alignment refining Chinese README installation and troubleshooting guidance while keeping all three shared skills and host manifest schemas unchanged.
 
 **Changed**
 
-- Aligns plugin and host manifests to 0.39.2 in lockstep with no functional changes.
+- Aligns plugin and host manifests to 0.39.3 in lockstep and refines Chinese README clarity with no functional skill changes.
 
 **Upgrade Notes**
 
-Adopt in lockstep with Foundation 0.39.2.
+Adopt in lockstep with Foundation 0.39.3.
 <!-- release-skill:managed:end id=latest-release -->
 
 `foundation-adoption-review` is the read-only diagnosis skill for deciding whether a project can reuse a published Foundation capability. It compares caller-provided capability-catalog and `adopt-plan` results, then distinguishes direct adoption, thin adaptation, candidate matches, no match, and missed existing capability.
@@ -65,7 +65,7 @@ qoder plugins marketplace add ifoohoo/skill-family-hub
 qoder plugins install foundation-adoption-review@skill-family-hub
 ```
 
-Kimi Code is installed through release-skill's controlled interactive flow from the frozen public Plugin repository and exact target version 0.32.0 tag. Its Hub registration and gate are verified separately, and the host path runs only after that Hub update completes. WorkBuddy uses its desktop plugin marketplace and the same Hub `codebuddy` distribution surface, but its installation, discovery, and invocation results must be checked separately from CodeBuddy. Qoder uses the Hub's `qoder` distribution surface; installation, discovery, source binding, Skill loading, and one read-only invocation require their own checks on Qoder CLI 1.1.30.
+Kimi Code is installed through release-skill's controlled interactive flow from the frozen public Plugin repository and exact target version tag. Its Hub registration and gate are verified separately, and the host path runs only after that Hub update completes. WorkBuddy uses its desktop plugin marketplace and the same Hub `codebuddy` distribution surface, but its installation, discovery, and invocation results must be checked separately from CodeBuddy. Qoder uses the Hub's `qoder` distribution surface; installation, discovery, source binding, Skill loading, and one read-only invocation require their own checks on Qoder CLI 1.1.30.
 
 These host checks run only after the release is published, verified, and accepted by the Hub. The post-verification step creates a frozen existing-entry update proposal for the Hub's independent process to ingest, validate, and publish. The repository's current source state does not by itself prove Marketplace availability.
 

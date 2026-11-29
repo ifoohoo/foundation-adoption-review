@@ -1,0 +1,15 @@
+version: 0.39.3
+date: 2026-11-29
+locales:
+  zh-CN:
+    summary: 随 Foundation 0.39.3 锁步补丁发布，优化中文安装与排障说明表达，保持三个共享技能字节与四宿主清单结构不变。
+    upgradeNotes: 与 Foundation 0.39.3 锁步采用。
+    changes:
+      changed:
+        - 插件与四宿主清单版本锁步前移至 0.39.3，优化中文 README 说明表达（三个共享技能无接口变更）。
+  en:
+    summary: Lockstep 0.39.3 patch alignment refining Chinese README installation and troubleshooting guidance while keeping all three shared skills and host manifest schemas unchanged.
+    upgradeNotes: Adopt in lockstep with Foundation 0.39.3.
+    changes:
+      changed:
+        - Aligns plugin and host manifests to 0.39.3 in lockstep and refines Chinese README clarity with no functional skill changes.

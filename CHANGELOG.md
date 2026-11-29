@@ -1,5 +1,20 @@
 # Changelog
 
+<!-- release-skill:changelog:start version=0.39.3 locale=en baseline=sha256:07ac2d97982d4a526c7c3189dc6364ea85d93771c348c3c994a9911a1a2d9cec -->
+## [0.39.3] - 2026-11-29
+
+Lockstep 0.39.3 patch alignment refining Chinese README installation and troubleshooting guidance while keeping all three shared skills and host manifest schemas unchanged.
+
+### Changed
+
+- Aligns plugin and host manifests to 0.39.3 in lockstep and refines Chinese README clarity with no functional skill changes.
+
+### Upgrade Notes
+
+Adopt in lockstep with Foundation 0.39.3.
+<!-- release-skill:changelog:end version=0.39.3 locale=en -->
+
+
 <!-- release-skill:changelog:start version=0.39.2 locale=en baseline=sha256:020fc5dea873b32653d95e2c25cef3cbcd7c72add63287139168d49a592c2ed5 -->
 ## [0.39.2] - 2026-11-26
 
