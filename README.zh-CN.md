@@ -3,20 +3,20 @@
 
 # foundation-adoption-review
 
-<!-- release-skill:release-version: 0.39.3 -->
+<!-- release-skill:release-version: 0.39.4 -->
 
 <!-- release-skill:managed:start id=latest-release -->
-**0.39.3** (2026-11-29)
+**0.39.4** (2026-11-30)
 
-随 Foundation 0.39.3 锁步补丁发布，优化中文安装与排障说明表达，保持三个共享技能字节与四宿主清单结构不变。
+随 Foundation 0.39.4 锁步发布，补齐 foundation-adoption-review 技能四问中文结构，保持只读诊断职责与四宿主清单结构不变。
 
 **变更**
 
-- 插件与四宿主清单版本锁步前移至 0.39.3，优化中文 README 说明表达（三个共享技能无接口变更）。
+- 插件与四宿主清单版本锁步前移至 0.39.4，补齐 foundation-adoption-review/SKILL.md 四问中文结构与自审判据（接口与权限边界不变）。
 
 **升级说明**
 
-与 Foundation 0.39.3 锁步采用。
+与 Foundation 0.39.4 锁步采用。
 <!-- release-skill:managed:end id=latest-release -->
 
 `foundation-adoption-review` 是一个只读诊断 Skill，用来判断项目能否复用已经发布的 Foundation 能力。它读取调用方提供的 capability catalog 与 `adopt-plan` 结果，把需求归为直接采用、薄适配、候选匹配、无匹配或漏看已有能力。

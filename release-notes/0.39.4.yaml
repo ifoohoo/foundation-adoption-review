@@ -1,0 +1,15 @@
+version: 0.39.4
+date: 2026-11-30
+locales:
+  zh-CN:
+    summary: 随 Foundation 0.39.4 锁步发布，补齐 foundation-adoption-review 技能四问中文结构，保持只读诊断职责与四宿主清单结构不变。
+    upgradeNotes: 与 Foundation 0.39.4 锁步采用。
+    changes:
+      changed:
+        - 插件与四宿主清单版本锁步前移至 0.39.4，补齐 foundation-adoption-review/SKILL.md 四问中文结构与自审判据（接口与权限边界不变）。
+  en:
+    summary: Lockstep 0.39.4 release enhancing foundation-adoption-review with explicit four-question Chinese workflow structure while keeping read-only adoption review rules and host manifest schemas unchanged.
+    upgradeNotes: Adopt in lockstep with Foundation 0.39.4.
+    changes:
+      changed:
+        - Aligns plugin and host manifests to 0.39.4 in lockstep and completes the four-question Chinese workflow structure in foundation-adoption-review/SKILL.md with no permission or interface changes.

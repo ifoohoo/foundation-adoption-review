@@ -131,7 +131,7 @@ test("plugin closure contains three skills, four host manifests, and one Agent P
   const releaseNotes0193 = await readFile(path.join(PACKAGE_ROOT, "release-notes/0.19.3.yaml"), "utf8");
 
   assert.equal(packageJson.name, "foundation-adoption-review");
-  assert.equal(packageJson.version, "0.39.3");
+  assert.equal(packageJson.version, "0.39.4");
   assert.equal(packageJson.private, true);
   const publicMirrorBase = ["https://github", ".com/ifoohoo/foundation-adoption-review"].join("");
   const pagesSiteUrl = ["https://ifoohoo", ".github", ".io/skill-family-foundation-site/"].join("");
@@ -198,11 +198,11 @@ test("plugin closure contains three skills, four host manifests, and one Agent P
   // 0.39.0 same-batch values were accepted in development039-product-review.json, I039-3.
   // B-02 convergence aligned CLI references (check shadowing / check deps / adopt-plan deps / check monitor) and installed artifact-graph 1.2.0 in skill bodies and references.
   const expectedHashes = new Map([
-    [".codex-plugin/plugin.json", "2859d3c33b8fac9dec76a64abfc12efb1aabd13e136596e38c2c1a3e34ea18af"],
-    [".claude-plugin/plugin.json", "7d285afaadba8acf16a8e317b15c47330c55a898ed3288b28b543b838bb6ed04"],
-    [".kimi-plugin/plugin.json", "7d285afaadba8acf16a8e317b15c47330c55a898ed3288b28b543b838bb6ed04"],
-    [".qoder-plugin/plugin.json", "7d285afaadba8acf16a8e317b15c47330c55a898ed3288b28b543b838bb6ed04"],
-    ["skills/foundation-adoption-review/SKILL.md", "1f78a46baaa76b868da5bffc62a0a62768c023a0e21c2039b6c2b9454b0cf006"],
+    [".codex-plugin/plugin.json", "f21c8ebdc5452aae2b5da61b364fd97105874e349ff32a756c368390dec38bed"],
+    [".claude-plugin/plugin.json", "f6af1f8135ed49591007bd36a47a38de1afe06caf3669326c7ad373eb9d2c093"],
+    [".kimi-plugin/plugin.json", "f6af1f8135ed49591007bd36a47a38de1afe06caf3669326c7ad373eb9d2c093"],
+    [".qoder-plugin/plugin.json", "f6af1f8135ed49591007bd36a47a38de1afe06caf3669326c7ad373eb9d2c093"],
+    ["skills/foundation-adoption-review/SKILL.md", "4650511ad388b5e9423590b7926ab5b8ef58f86a2c523c31b433788abd3f1ee0"],
     ["skills/foundation-engineering-check/SKILL.md", "400f5842805f725e42e4d48564b386b1e1c5d45f4df5ce943fbccd438935043a"],
     ["skills/foundation-initialize/SKILL.md", "d0278310fa2644b3c5ced7aa083cd87d2a2e00b90030da487122e0c0ebfcd590"],
     ["skills/foundation-initialize/references/execution-design.md", "9f5345f86cf629836b8bc58292e7d3dc21e5e0a6caff828e9bec470bfa4cb64d"],

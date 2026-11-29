@@ -1,5 +1,20 @@
 # Changelog
 
+<!-- release-skill:changelog:start version=0.39.4 locale=en baseline=sha256:26ba13e31e5390b0fea967f5e7d4f00e1383689adf20956b2b711b0e1237fcf3 -->
+## [0.39.4] - 2026-11-30
+
+Lockstep 0.39.4 release enhancing foundation-adoption-review with explicit four-question Chinese workflow structure while keeping read-only adoption review rules and host manifest schemas unchanged.
+
+### Changed
+
+- Aligns plugin and host manifests to 0.39.4 in lockstep and completes the four-question Chinese workflow structure in foundation-adoption-review/SKILL.md with no permission or interface changes.
+
+### Upgrade Notes
+
+Adopt in lockstep with Foundation 0.39.4.
+<!-- release-skill:changelog:end version=0.39.4 locale=en -->
+
+
 <!-- release-skill:changelog:start version=0.39.3 locale=en baseline=sha256:07ac2d97982d4a526c7c3189dc6364ea85d93771c348c3c994a9911a1a2d9cec -->
 ## [0.39.3] - 2026-11-29
 

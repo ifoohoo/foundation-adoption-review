@@ -1,5 +1,20 @@
 # 变更日志
 
+<!-- release-skill:changelog:start version=0.39.4 locale=zh-CN baseline=sha256:d6aee488e882e7e85df590d87dfb784a18f327b144552b64f55c7a92d8e92e76 -->
+## [0.39.4] - 2026-11-30
+
+随 Foundation 0.39.4 锁步发布，补齐 foundation-adoption-review 技能四问中文结构，保持只读诊断职责与四宿主清单结构不变。
+
+### 变更
+
+- 插件与四宿主清单版本锁步前移至 0.39.4，补齐 foundation-adoption-review/SKILL.md 四问中文结构与自审判据（接口与权限边界不变）。
+
+### 升级说明
+
+与 Foundation 0.39.4 锁步采用。
+<!-- release-skill:changelog:end version=0.39.4 locale=zh-CN -->
+
+
 <!-- release-skill:changelog:start version=0.39.3 locale=zh-CN baseline=sha256:9baf7f3621071afae785e407107b0aae33b1fbefd53499326d46ce9e25b4f59e -->
 ## [0.39.3] - 2026-11-29
 
