@@ -1,0 +1,15 @@
+version: 0.39.5
+date: 2026-12-13
+locales:
+  zh-CN:
+    summary: 随 Foundation 0.39.5 锁步发布，在 foundation-initialize 技能中固化中立的 <projectId>-workspace / <projectId> 双仓命名约定，保持只读诊断职责与四宿主清单结构不变。
+    upgradeNotes: 与 Foundation 0.39.5 锁步采用。
+    changes:
+      changed:
+        - 插件与四宿主清单版本锁步前移至 0.39.5，并在 foundation-initialize/SKILL.md 中明确组织中立的双仓命名与去后缀指导（权限与接口边界不变）。
+  en:
+    summary: Lockstep 0.39.5 release documenting the organization-neutral <projectId>-workspace / <projectId> naming convention in foundation-initialize while keeping read-only adoption review rules and host manifest schemas unchanged.
+    upgradeNotes: Adopt in lockstep with Foundation 0.39.5.
+    changes:
+      changed:
+        - Aligns plugin and host manifests to 0.39.5 in lockstep and documents the organization-neutral dual-repo naming convention in foundation-initialize/SKILL.md with no permission or interface changes.

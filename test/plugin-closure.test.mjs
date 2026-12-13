@@ -131,7 +131,7 @@ test("plugin closure contains three skills, four host manifests, and one Agent P
   const releaseNotes0193 = await readFile(path.join(PACKAGE_ROOT, "release-notes/0.19.3.yaml"), "utf8");
 
   assert.equal(packageJson.name, "foundation-adoption-review");
-  assert.equal(packageJson.version, "0.39.4");
+  assert.equal(packageJson.version, "0.39.5");
   assert.equal(packageJson.private, true);
   const publicMirrorBase = ["https://github", ".com/ifoohoo/foundation-adoption-review"].join("");
   const pagesSiteUrl = ["https://ifoohoo", ".github", ".io/skill-family-foundation-site/"].join("");
@@ -198,13 +198,13 @@ test("plugin closure contains three skills, four host manifests, and one Agent P
   // 0.39.0 same-batch values were accepted in development039-product-review.json, I039-3.
   // B-02 convergence aligned CLI references (check shadowing / check deps / adopt-plan deps / check monitor) and installed artifact-graph 1.2.0 in skill bodies and references.
   const expectedHashes = new Map([
-    [".codex-plugin/plugin.json", "f21c8ebdc5452aae2b5da61b364fd97105874e349ff32a756c368390dec38bed"],
-    [".claude-plugin/plugin.json", "f6af1f8135ed49591007bd36a47a38de1afe06caf3669326c7ad373eb9d2c093"],
-    [".kimi-plugin/plugin.json", "f6af1f8135ed49591007bd36a47a38de1afe06caf3669326c7ad373eb9d2c093"],
-    [".qoder-plugin/plugin.json", "f6af1f8135ed49591007bd36a47a38de1afe06caf3669326c7ad373eb9d2c093"],
+    [".codex-plugin/plugin.json", "4a52921ef2fa62dcd6c8e33024c54e5fdeb61661c3bd55028d8bc4bad25ba2a2"],
+    [".claude-plugin/plugin.json", "2cf5aaad1472ecd0496f13e08c3233af3e068bd82ebb98c2d41315c39cb8b5f0"],
+    [".kimi-plugin/plugin.json", "2cf5aaad1472ecd0496f13e08c3233af3e068bd82ebb98c2d41315c39cb8b5f0"],
+    [".qoder-plugin/plugin.json", "2cf5aaad1472ecd0496f13e08c3233af3e068bd82ebb98c2d41315c39cb8b5f0"],
     ["skills/foundation-adoption-review/SKILL.md", "4650511ad388b5e9423590b7926ab5b8ef58f86a2c523c31b433788abd3f1ee0"],
     ["skills/foundation-engineering-check/SKILL.md", "400f5842805f725e42e4d48564b386b1e1c5d45f4df5ce943fbccd438935043a"],
-    ["skills/foundation-initialize/SKILL.md", "d0278310fa2644b3c5ced7aa083cd87d2a2e00b90030da487122e0c0ebfcd590"],
+    ["skills/foundation-initialize/SKILL.md", "9fcaa8856c5b507879f9bfacadad895291143faa35a34b00a06b1bbc6f4e7b86"],
     ["skills/foundation-initialize/references/execution-design.md", "9f5345f86cf629836b8bc58292e7d3dc21e5e0a6caff828e9bec470bfa4cb64d"],
     ["skills/foundation-initialize/references/foundation-wiring.md", "ba86297ee49e927d1215f5588e619c9b58038627f6aac5426564b1554ce41527"],
     ["skills/foundation-initialize/references/support-wiring.md", "ae162e5e14abfb7bc9df3498f552f560edc8e43f4c87193d549be2d82500eb45"],

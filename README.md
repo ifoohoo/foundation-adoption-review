@@ -3,20 +3,20 @@
 
 # foundation-adoption-review
 
-<!-- release-skill:release-version: 0.39.4 -->
+<!-- release-skill:release-version: 0.39.5 -->
 
 <!-- release-skill:managed:start id=latest-release -->
-**0.39.4** (2026-11-30)
+**0.39.5** (2026-12-13)
 
-Lockstep 0.39.4 release enhancing foundation-adoption-review with explicit four-question Chinese workflow structure while keeping read-only adoption review rules and host manifest schemas unchanged.
+Lockstep 0.39.5 release documenting the organization-neutral <projectId>-workspace / <projectId> naming convention in foundation-initialize while keeping read-only adoption review rules and host manifest schemas unchanged.
 
 **Changed**
 
-- Aligns plugin and host manifests to 0.39.4 in lockstep and completes the four-question Chinese workflow structure in foundation-adoption-review/SKILL.md with no permission or interface changes.
+- Aligns plugin and host manifests to 0.39.5 in lockstep and documents the organization-neutral dual-repo naming convention in foundation-initialize/SKILL.md with no permission or interface changes.
 
 **Upgrade Notes**
 
-Adopt in lockstep with Foundation 0.39.4.
+Adopt in lockstep with Foundation 0.39.5.
 <!-- release-skill:managed:end id=latest-release -->
 
 `foundation-adoption-review` is the read-only diagnosis skill for deciding whether a project can reuse a published Foundation capability. It compares caller-provided capability-catalog and `adopt-plan` results, then distinguishes direct adoption, thin adaptation, candidate matches, no match, and missed existing capability.

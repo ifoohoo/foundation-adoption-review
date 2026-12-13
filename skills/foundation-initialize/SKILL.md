@@ -31,13 +31,13 @@ description: 从已跑通的最小业务 Skill 出发初始化可持续演进的
 
 每一步只读取当时需要的那份参考，不预先加载全部。
 
-1. **核对授权与事实**：确认目标目录、写入范围、项目身份、目标宿主与当前授权。事实不足时列出具体缺项；只缺不依赖当前步骤的事实时，其余步骤继续。
+1. **核对授权与事实**：确认目标目录、写入范围、项目身份、目标宿主与当前授权。遵循组织中立的双仓与目录命名约定：`projectId` 取不含 `-workspace` 后缀的裸 kebab-case 标识，私有开发工作区目录与仓库统一命名为 `<projectId>-workspace`，如需公开发布镜像则另设 `<projectId>` 公开仓（不依赖任何个人本地 `AGENTS.md` 约定）。事实不足时列出具体缺项；只缺不依赖当前步骤的事实时，其余步骤继续。
 
 2. **还原业务路径**：从最小 Skill 正文梳理原始业务步骤、关键交接点和人工确认点。业务规则的权威是这份 Skill 与用户的确认，不是本入口的推测。
 
 3. **设计执行结构**：分别设计 Skill 分层、子智能体职责和会话边界，给出上下文预算依据。方法见 `references/execution-design.md`，到这一步才读取。简单任务保留一个入口、一个会话，不为每个步骤创建 Agent。执行设计写入目标项目制品图登记的 Design 制品；目标没有制品图时，把类型、路径和配置选择交给正式 `artifact-chain-bootstrap`，不建第二份计划树。清单推荐与权威路由在第 7 步按 `references/support-wiring.md` 执行；本步不读取清单，不复制共同或技能族类型数组。
 
-4. **生成或接入工程骨架**：空目标用 `skill-family-kit scaffold` 生成；目标已有任何条目（含点文件）时，`scaffold` 拒绝写入。非空且缺三份官方登记（`.foundation/file-registry.json`、`skill-family.project-manifest.json`、`skill-family.managed-file-lock.json`）时，走 `skill-family-kit check register-existing` 作为唯一合法的首次写入；`relock` 不为缺锁工程播种。已有合法三份登记的非空目标先运行只读的 `skill-family-kit adopt-plan`，该命令没有 apply，也不授权整份计划。后续写入只按用户已批准的写集做必要增量。
+4. **生成或接入工程骨架**：空目标用 `skill-family-kit scaffold` 生成（目标目录推荐命名为 `<projectId>-workspace` 以与可选公开镜像仓 `<projectId>` 隔离；`scaffold` 会拒绝以 `-workspace` 结尾的 `projectId` 以防止生成 `<id>-workspace-workspace`，未显式传 `--project-id` 且目标目录名为 `<projectId>-workspace` 时自动剥离后缀推导 `projectId`）；目标已有任何条目（含点文件）时，`scaffold` 拒绝写入。非空且缺三份官方登记（`.foundation/file-registry.json`、`skill-family.project-manifest.json`、`skill-family.managed-file-lock.json`）时，走 `skill-family-kit check register-existing` 作为唯一合法的首次写入；`relock` 不为缺锁工程播种。已有合法三份登记的非空目标先运行只读的 `skill-family-kit adopt-plan`，该命令没有 apply，也不授权整份计划。后续写入只按用户已批准的写集做必要增量。
 
    默认可编辑技能源是技能包根下的 `skills/`。骨架把它登记为手写分类 `skills/**`，不因此生成空业务 Skill。已有合法兼容入口用同一套 `engineering.entries[].physicalRef` 声明位置；默认源和显式兼容源走同一核对规则。逻辑入口名必须唯一；悬空引用或越界路径判定失败。两个逻辑入口可以共用同一物理文件，这不表示双重编辑权威。源与生成关系用已有合同核对：`.foundation/file-registry.json` 的分类、`SOURCE-OF-TRUTH.md` 的生成谱系、`compileProjectionPlan` 的 `authoritySources`，以及宿主构建清单的 `sourceClosure` / `sourcePath` / `target`。不要自造 engineering 字段，也不要把投影目录登记成第二份源。普通 Node 工程没有业务技能时，不要为了填目录而伪造一项业务能力；没有最小 Skill 时停在输入缺口，回到业务探索或技能创作，不把骨架示例包当成业务入口。
 

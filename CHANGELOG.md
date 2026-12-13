@@ -1,5 +1,20 @@
 # Changelog
 
+<!-- release-skill:changelog:start version=0.39.5 locale=en baseline=sha256:76f6d3f85ffa6e9a0606d85fedeb9dee9b0512364b683139d9ed12d4020d4d3c -->
+## [0.39.5] - 2026-12-13
+
+Lockstep 0.39.5 release documenting the organization-neutral <projectId>-workspace / <projectId> naming convention in foundation-initialize while keeping read-only adoption review rules and host manifest schemas unchanged.
+
+### Changed
+
+- Aligns plugin and host manifests to 0.39.5 in lockstep and documents the organization-neutral dual-repo naming convention in foundation-initialize/SKILL.md with no permission or interface changes.
+
+### Upgrade Notes
+
+Adopt in lockstep with Foundation 0.39.5.
+<!-- release-skill:changelog:end version=0.39.5 locale=en -->
+
+
 <!-- release-skill:changelog:start version=0.39.4 locale=en baseline=sha256:26ba13e31e5390b0fea967f5e7d4f00e1383689adf20956b2b711b0e1237fcf3 -->
 ## [0.39.4] - 2026-11-30
 

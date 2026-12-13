@@ -1,5 +1,20 @@
 # 变更日志
 
+<!-- release-skill:changelog:start version=0.39.5 locale=zh-CN baseline=sha256:5c21f3e5cc33331e045174ac35e33c029e9ebac8e42210f817fb16cb8bf9beec -->
+## [0.39.5] - 2026-12-13
+
+随 Foundation 0.39.5 锁步发布，在 foundation-initialize 技能中固化中立的 <projectId>-workspace / <projectId> 双仓命名约定，保持只读诊断职责与四宿主清单结构不变。
+
+### 变更
+
+- 插件与四宿主清单版本锁步前移至 0.39.5，并在 foundation-initialize/SKILL.md 中明确组织中立的双仓命名与去后缀指导（权限与接口边界不变）。
+
+### 升级说明
+
+与 Foundation 0.39.5 锁步采用。
+<!-- release-skill:changelog:end version=0.39.5 locale=zh-CN -->
+
+
 <!-- release-skill:changelog:start version=0.39.4 locale=zh-CN baseline=sha256:d6aee488e882e7e85df590d87dfb784a18f327b144552b64f55c7a92d8e92e76 -->
 ## [0.39.4] - 2026-11-30
 
